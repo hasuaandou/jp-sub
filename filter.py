@@ -69,7 +69,7 @@ def main():
             total -= 1
 
     proxies = []
-    groups = []
+    region_groups = []
     all_names = []
     for code, _ in PATTERNS:
         names = []
@@ -79,18 +79,31 @@ def main():
             proxies.append(p)
         all_names += names
         if names:
-            groups.append({"name": LABELS[code], "type": "select", "proxies": ["自动选择"] + names})
+            region_groups.append(
+                {
+                    "name": LABELS[code],
+                    "type": "url-test",
+                    "proxies": names,
+                    "url": "http://www.gstatic.com/generate_204",
+                    "interval": 300,
+                }
+            )
         print(code, len(names))
 
-    groups.append(
+    groups = [
+        {
+            "name": "节点选择",
+            "type": "select",
+            "proxies": ["自动选择"] + [g["name"] for g in region_groups],
+        },
         {
             "name": "自动选择",
             "type": "url-test",
             "proxies": all_names,
             "url": "http://www.gstatic.com/generate_204",
             "interval": 300,
-        }
-    )
+        },
+    ] + region_groups
 
     cfg = {
         "mixed-port": 7890,
@@ -99,7 +112,7 @@ def main():
         "log-level": "info",
         "proxies": proxies,
         "proxy-groups": groups,
-        "rules": ["MATCH,日本"],
+        "rules": ["MATCH,节点选择"],
     }
     with open("jp.yaml", "w", encoding="utf-8") as f:
         yaml.safe_dump(cfg, f, allow_unicode=True, sort_keys=False)
