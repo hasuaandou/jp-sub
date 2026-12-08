@@ -19,18 +19,19 @@ PATTERNS = [
     ("US", re.compile(r"(美国|美國|United States|纽约|紐約|洛杉矶|洛杉磯|Los Angeles|New York|Chicago|芝加哥|Seattle|西雅图|西雅圖|San Jose|硅谷|矽谷|Dallas|达拉斯|達拉斯|🇺🇸|(?<![A-Za-z])US(?![A-Za-z]))", re.I)),
     ("SEA", re.compile(r"(马来西亚|馬來西亞|Malaysia|泰国|泰國|Thailand|越南|Vietnam|印尼|印度尼西亚|印度尼西亞|Indonesia|菲律宾|菲律賓|Philippines|柬埔寨|Cambodia|缅甸|緬甸|Myanmar|老挝|老撾|Laos|文莱|文萊|Brunei|🇲🇾|🇹🇭|🇻🇳|🇮🇩|🇵🇭|🇰🇭|🇲🇲|🇱🇦|🇧🇳)", re.I)),
 ]
-LABELS = {"JP": "日本", "SG": "新加坡", "US": "美国", "SEA": "东南亚"}
+LABELS = {"JP": "日本", "SG": "新加坡", "US": "美国", "SEA": "东南亚", "OTH": "其他"}
 GOOD = {"vless", "trojan", "vmess", "ss"}
-PER_GROUP = 30
+PER_GROUP = {"JP": 25, "SG": 20, "US": 20, "SEA": 12, "OTH": 22}
 TOTAL_MAX = 99
-TRIM_ORDER = ["US", "SEA", "SG", "JP"]  # cut from these first
+TRIM_ORDER = ["OTH", "US", "SEA", "SG", "JP"]  # cut from these first
+GROUP_ORDER = ["JP", "SG", "US", "SEA", "OTH"]
 
 
 def classify(name):
     for code, pat in PATTERNS:
         if pat.search(name):
             return code
-    return None
+    return "OTH"
 
 
 def reachable(p):
@@ -55,7 +56,7 @@ def filter_alive(lst):
 
 def main():
     seen = set()
-    buckets = {code: [] for code, _ in PATTERNS}
+    buckets = {code: [] for code in GROUP_ORDER}
     for url in SOURCES:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -71,8 +72,6 @@ def main():
             if t not in GOOD:
                 continue
             code = classify(str(p.get("name", "")))
-            if not code:
-                continue
             key = (str(p.get("server", "")), str(p.get("port", "")), t)
             if key in seen:
                 continue
@@ -82,7 +81,7 @@ def main():
     for code in buckets:
         lst = buckets[code]
         lst.sort(key=lambda p: 0 if str(p.get("type", "")).lower() in ("vless", "trojan") else 1)
-        buckets[code] = filter_alive(lst[:60])[:PER_GROUP]
+        buckets[code] = filter_alive(lst[:80])[: PER_GROUP[code]]
 
     total = sum(len(v) for v in buckets.values())
     for code in TRIM_ORDER:
@@ -93,7 +92,7 @@ def main():
     proxies = []
     region_groups = []
     all_names = []
-    for code, _ in PATTERNS:
+    for code in GROUP_ORDER:
         names = []
         for i, p in enumerate(buckets[code], 1):
             p["name"] = f"{code}-{i:02d} {p['name']}"[:60]
