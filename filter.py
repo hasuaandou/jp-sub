@@ -19,9 +19,9 @@ PATTERNS = [
     ("US", re.compile(r"(美国|美國|United States|纽约|紐約|洛杉矶|洛杉磯|Los Angeles|New York|Chicago|芝加哥|Seattle|西雅图|西雅圖|San Jose|硅谷|矽谷|Dallas|达拉斯|達拉斯|🇺🇸|(?<![A-Za-z])US(?![A-Za-z]))", re.I)),
     ("SEA", re.compile(r"(马来西亚|馬來西亞|Malaysia|泰国|泰國|Thailand|越南|Vietnam|印尼|印度尼西亚|印度尼西亞|Indonesia|菲律宾|菲律賓|Philippines|柬埔寨|Cambodia|缅甸|緬甸|Myanmar|老挝|老撾|Laos|文莱|文萊|Brunei|🇲🇾|🇹🇭|🇻🇳|🇮🇩|🇵🇭|🇰🇭|🇲🇲|🇱🇦|🇧🇳)", re.I)),
 ]
-LABELS = {"JP": "日本", "SG": "新加坡", "US": "美国", "SEA": "东南亚", "OTH": "其他"}
+LABELS = {"JP": "日本", "SG": "新加坡", "US": "美国", "SEA": "东南亚", "OTH": "其他", "HY2": "Hy2实验"}
 GOOD = {"vless", "trojan", "vmess", "ss"}
-PER_GROUP = {"JP": 25, "SG": 20, "US": 20, "SEA": 12, "OTH": 22}
+PER_GROUP = {"JP": 25, "SG": 20, "US": 20, "SEA": 12, "OTH": 22, "HY2": 15}
 TOTAL_MAX = 99
 TRIM_ORDER = ["OTH", "US", "SEA", "SG", "JP"]  # cut from these first
 GROUP_ORDER = ["JP", "SG", "US", "SEA", "OTH"]
@@ -56,7 +56,7 @@ def filter_alive(lst):
 
 def main():
     seen = set()
-    buckets = {code: [] for code in GROUP_ORDER}
+    buckets = {code: [] for code in GROUP_ORDER + ["HY2"]}
     for url in SOURCES:
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -69,6 +69,13 @@ def main():
             if not isinstance(p, dict):
                 continue
             t = str(p.get("type", "")).lower()
+            if t == "hysteria2":
+                key = (str(p.get("server", "")), str(p.get("port", "")), t)
+                if key in seen:
+                    continue
+                seen.add(key)
+                buckets["HY2"].append(p)
+                continue
             if t not in GOOD:
                 continue
             code = classify(str(p.get("name", "")))
@@ -81,9 +88,13 @@ def main():
     for code in buckets:
         lst = buckets[code]
         lst.sort(key=lambda p: 0 if str(p.get("type", "")).lower() in ("vless", "trojan") else 1)
-        buckets[code] = filter_alive(lst[:80])[: PER_GROUP[code]]
+        if code == "HY2":
+            # hy2 is UDP: the TCP reachability check does not apply
+            buckets[code] = lst[: PER_GROUP[code]]
+        else:
+            buckets[code] = filter_alive(lst[:80])[: PER_GROUP[code]]
 
-    total = sum(len(v) for v in buckets.values())
+    total = sum(len(buckets[c]) for c in GROUP_ORDER)
     for code in TRIM_ORDER:
         while total > TOTAL_MAX and buckets[code]:
             buckets[code].pop()
@@ -92,7 +103,7 @@ def main():
     proxies = []
     region_groups = []
     all_names = []
-    for code in GROUP_ORDER:
+    for code in GROUP_ORDER + ["HY2"]:
         names = []
         for i, p in enumerate(buckets[code], 1):
             p["name"] = f"{code}-{i:02d} {p['name']}"[:60]
