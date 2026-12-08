@@ -1252,121 +1252,14 @@ proxies:
       Host: cacerts.digicert.com
     path: /
 proxy-groups:
-- name: 日本
+- name: 节点选择
   type: select
   proxies:
   - 自动选择
-  - JP-01 🇯🇵[www.v2nodes.com] vless-JP-1...
-  - 'JP-02 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  - JP-03 🇯🇵 日本 | JPN 4
-  - JP-04 日本 002
-  - JP-05 日本 003
-  - JP-06 日本 004
-  - JP-07 日本 005
-  - JP-08 日本 006
-  - JP-09 日本 007
-  - JP-10 日本 008
-  - JP-11 日本 009
-  - JP-12 日本 010
-  - JP-13 日本 011
-  - JP-14 日本 012
-  - JP-15 日本 013
-  - JP-16 日本 014
-  - JP-17 日本 015
-  - JP-18 日本 016
-  - JP-19 日本 017
-  - JP-20 日本 018
-  - JP-21 日本 019
-  - JP-22 日本 020
-  - JP-23 日本 021
-  - JP-24 日本 022
-  - JP-25 日本 023
-  - JP-26 日本 024
-  - JP-27 日本 025
-  - JP-28 日本 026
-  - JP-29 日本 027
-  - JP-30 日本 028
-- name: 新加坡
-  type: select
-  proxies:
-  - 自动选择
-  - 'SG-01 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  - 'SG-03 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
-  - SG-04 🇸🇬[www.v2nodes.com] vless-SG-1...
-  - SG-05 🇸🇬[www.v2nodes.com] vless-SG-8...
-  - 'SG-06 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - 'SG-07 🇸🇬[www.v2nodes.com] trojan-SG #1'
-  - 'SG-08 🇸🇬 新加坡 | SGP #3'
-  - 'SG-09 🇸🇬 新加坡 | SGP #4'
-  - 'SG-10 🇸🇬 新加坡 | SGP #5'
-  - SG-11 🇸🇬 新加坡 | SGP
-  - SG-12 🇸🇬 新加坡 | SGP 3
-  - SG-13 🇸🇬 新加坡 | SGP 5
-  - SG-14 新加坡 003
-  - SG-15 新加坡 004
-  - SG-16 新加坡 005
-  - SG-17 新加坡 006
-  - SG-18 新加坡 007
-  - SG-19 新加坡 008
-  - SG-20 新加坡 009
-  - SG-21 新加坡 010
-  - SG-22 新加坡 011
-  - SG-23 新加坡 012
-  - SG-24 新加坡 013
-  - SG-25 🇸🇬_新加坡 (2)
-  - SG-26 🇸🇬_新加坡 (8)
-  - SG-27 🇸🇬_新加坡 (3)
-  - SG-28 🇸🇬_新加坡 (4)
-  - SG-29 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 'SG-30 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-- name: 美国
-  type: select
-  proxies:
-  - 自动选择
-  - US-01 🇺🇸_US_美国_IPV4
-  - US-02 🇺🇸_US_美国_IPV4 (6)
-  - 'US-03 🇺🇸[www.v2nodes.com] vless-US-1... #2'
-  - 'US-04 🇺🇸[www.v2nodes.com] vless-US-1... #4'
-  - US-05 🇺🇸[www.v2nodes.com] trojan-US-...
-  - US-06 🇺🇸US_13|4.0MB/s
-  - 'US-07 🇺🇸 美国 | USA #1'
-  - 'US-08 🇺🇸 美国 | USA #2'
-  - 'US-09 🇺🇸 美国 | USA #5'
-  - 'US-10 🇺🇸 美国 | USA #6'
-  - 'US-11 🇺🇸 美国 | USA #7'
-  - US-12 🇺🇸 美国 | USA 9
-  - US-13 🇷🇺 俄罗斯 | RUS
-  - US-14 🇺🇸 美国 | USA 2
-  - US-15 🇺🇸 美国 | USA 3
-  - US-16 🇺🇸 美国 | USA 4
-  - US-17 🇺🇸 美国 | USA 7
-  - US-18 🇺🇸 美国 | USA 8
-  - US-19 🇺🇸 美国 | USA 11
-  - US-20 🇺🇸 美国 | USA 12
-  - US-21 美国 003
-  - US-22 美国 005
-  - US-23 美国 006
-  - US-24 美国 007
-  - US-25 美国 010
-  - US-26 美国 011
-  - US-27 美国 015
-- name: 东南亚
-  type: select
-  proxies:
-  - 自动选择
-  - SEA-01 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 'SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
-  - SEA-04 马来西亚 001
-  - SEA-05 越南 001
-  - SEA-06 泰国 001
-  - 'SEA-07 🇲🇾 马来西亚 | MYS #1'
-  - SEA-08 马来西亚 002
-  - SEA-09 菲律宾 001
-  - SEA-10 越南 002
-  - SEA-11 泰国 002
-  - SEA-12 泰国 003
+  - 日本
+  - 新加坡
+  - 美国
+  - 东南亚
 - name: 自动选择
   type: url-test
   proxies:
@@ -1471,5 +1364,124 @@ proxy-groups:
   - SEA-12 泰国 003
   url: http://www.gstatic.com/generate_204
   interval: 300
+- name: 日本
+  type: url-test
+  proxies:
+  - JP-01 🇯🇵[www.v2nodes.com] vless-JP-1...
+  - 'JP-02 🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  - JP-03 🇯🇵 日本 | JPN 4
+  - JP-04 日本 002
+  - JP-05 日本 003
+  - JP-06 日本 004
+  - JP-07 日本 005
+  - JP-08 日本 006
+  - JP-09 日本 007
+  - JP-10 日本 008
+  - JP-11 日本 009
+  - JP-12 日本 010
+  - JP-13 日本 011
+  - JP-14 日本 012
+  - JP-15 日本 013
+  - JP-16 日本 014
+  - JP-17 日本 015
+  - JP-18 日本 016
+  - JP-19 日本 017
+  - JP-20 日本 018
+  - JP-21 日本 019
+  - JP-22 日本 020
+  - JP-23 日本 021
+  - JP-24 日本 022
+  - JP-25 日本 023
+  - JP-26 日本 024
+  - JP-27 日本 025
+  - JP-28 日本 026
+  - JP-29 日本 027
+  - JP-30 日本 028
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+- name: 新加坡
+  type: url-test
+  proxies:
+  - 'SG-01 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+  - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+  - 'SG-03 🇸🇬[www.v2nodes.com] vless-SG-2... #2'
+  - SG-04 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - SG-05 🇸🇬[www.v2nodes.com] vless-SG-8...
+  - 'SG-06 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 'SG-07 🇸🇬[www.v2nodes.com] trojan-SG #1'
+  - 'SG-08 🇸🇬 新加坡 | SGP #3'
+  - 'SG-09 🇸🇬 新加坡 | SGP #4'
+  - 'SG-10 🇸🇬 新加坡 | SGP #5'
+  - SG-11 🇸🇬 新加坡 | SGP
+  - SG-12 🇸🇬 新加坡 | SGP 3
+  - SG-13 🇸🇬 新加坡 | SGP 5
+  - SG-14 新加坡 003
+  - SG-15 新加坡 004
+  - SG-16 新加坡 005
+  - SG-17 新加坡 006
+  - SG-18 新加坡 007
+  - SG-19 新加坡 008
+  - SG-20 新加坡 009
+  - SG-21 新加坡 010
+  - SG-22 新加坡 011
+  - SG-23 新加坡 012
+  - SG-24 新加坡 013
+  - SG-25 🇸🇬_新加坡 (2)
+  - SG-26 🇸🇬_新加坡 (8)
+  - SG-27 🇸🇬_新加坡 (3)
+  - SG-28 🇸🇬_新加坡 (4)
+  - SG-29 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-30 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+- name: 美国
+  type: url-test
+  proxies:
+  - US-01 🇺🇸_US_美国_IPV4
+  - US-02 🇺🇸_US_美国_IPV4 (6)
+  - 'US-03 🇺🇸[www.v2nodes.com] vless-US-1... #2'
+  - 'US-04 🇺🇸[www.v2nodes.com] vless-US-1... #4'
+  - US-05 🇺🇸[www.v2nodes.com] trojan-US-...
+  - US-06 🇺🇸US_13|4.0MB/s
+  - 'US-07 🇺🇸 美国 | USA #1'
+  - 'US-08 🇺🇸 美国 | USA #2'
+  - 'US-09 🇺🇸 美国 | USA #5'
+  - 'US-10 🇺🇸 美国 | USA #6'
+  - 'US-11 🇺🇸 美国 | USA #7'
+  - US-12 🇺🇸 美国 | USA 9
+  - US-13 🇷🇺 俄罗斯 | RUS
+  - US-14 🇺🇸 美国 | USA 2
+  - US-15 🇺🇸 美国 | USA 3
+  - US-16 🇺🇸 美国 | USA 4
+  - US-17 🇺🇸 美国 | USA 7
+  - US-18 🇺🇸 美国 | USA 8
+  - US-19 🇺🇸 美国 | USA 11
+  - US-20 🇺🇸 美国 | USA 12
+  - US-21 美国 003
+  - US-22 美国 005
+  - US-23 美国 006
+  - US-24 美国 007
+  - US-25 美国 010
+  - US-26 美国 011
+  - US-27 美国 015
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+- name: 东南亚
+  type: url-test
+  proxies:
+  - SEA-01 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 'SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
+  - SEA-04 马来西亚 001
+  - SEA-05 越南 001
+  - SEA-06 泰国 001
+  - 'SEA-07 🇲🇾 马来西亚 | MYS #1'
+  - SEA-08 马来西亚 002
+  - SEA-09 菲律宾 001
+  - SEA-10 越南 002
+  - SEA-11 泰国 002
+  - SEA-12 泰国 003
+  url: http://www.gstatic.com/generate_204
+  interval: 300
 rules:
-- MATCH,日本
+- MATCH,节点选择
