@@ -296,47 +296,75 @@ proxies:
       Host: pan1.global.ssl.fastly.net
     path: /
 - type: vless
-  name: JP-22 🇯🇵_日本 (2)
-  server: chuixuevl1.blowingsnowclouds.cc
+  name: JP-22 🇯🇵_日本 (5)
+  server: 3.112.67.101
   port: 443
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-  flow: xtls-rprx-vision
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
   tls: true
-  servername: updates.cdn-apple.com
-  sni: updates.cdn-apple.com
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
   skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 70V0gDLKL3niFsNn__9MQhPMCTB_M4kNdbOKNIulii4
-    short-id: 3191b53b
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
 - type: vless
-  name: JP-23 🇯🇵_日本 (3)
-  server: chuixuevl2.blowingsnowclouds.cc
+  name: JP-23 🇯🇵_日本 (6)
+  server: 177.2.187.28
   port: 443
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-  flow: xtls-rprx-vision
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
   tls: true
-  servername: updates.cdn-apple.com
-  sni: updates.cdn-apple.com
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- type: vless
+  name: JP-24 🇯🇵_日本 (8)
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   reality-opts:
-    public-key: XKNiiKGcjlO5JmFjfXAyWj3utWzrVJRRmoiCF_pVPDQ
-    short-id: 471edb92
-- cipher: aes-256-gcm
-  name: JP-24 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
-- cipher: aes-256-gcm
-  name: JP-25 🇯🇵[www.v2nodes.com] ss-JP-1544...
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  type: ss
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: JP-25 🇯🇵_日本 (10)
+  server: 139.162.91.235
+  port: 443
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
 - name: SG-01 🇸🇬[www.v2nodes.com] vless-SG-2...
   network: ws
   port: 8080
@@ -468,21 +496,7 @@ proxies:
     headers:
       Host: senflarelink-node-l0zzug.pages.dev
     path: /
-- name: SG-11 🇸🇬 新加坡 | SGP 2
-  server: 54.179.83.132
-  port: 443
-  type: vless
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-  servername: api.axesight.axeinnovation.ai
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: SG-12 新加坡 001
+- name: SG-11 新加坡 001
   type: trojan
   network: ws
   server: 103.25.202.114
@@ -494,7 +508,7 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: SG-13 新加坡 004
+- name: SG-12 新加坡 004
   type: trojan
   network: ws
   server: 139.162.62.195
@@ -507,38 +521,23 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - type: vless
-  name: SG-14 🇸🇬_新加坡 (2)
-  server: 43.160.254.163
+  name: SG-13 🇸🇬_新加坡 (2)
+  server: 159.223.71.229
   port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
   tls: true
-  servername: v1n3.11676767.xyz
-  sni: v1n3.11676767.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-- type: vless
-  name: SG-15 🇸🇬_新加坡 (3)
-  server: 161.118.227.139
-  port: 8443
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  udp: true
-  tls: true
-  servername: senflarelink-node-m3bfbn.pages.dev
-  sni: senflarelink-node-m3bfbn.pages.dev
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /flow=
+    path: /
     headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
+      Host: tvvtvtv.pages.dev
 - type: vless
-  name: SG-16 🇸🇬_新加坡 (4)
+  name: SG-14 🇸🇬_新加坡 (3)
   server: 47.84.59.83
   port: 443
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
@@ -554,64 +553,68 @@ proxies:
     headers:
       Host: senflarelink-node-8f0f7s.pages.dev
 - type: vless
-  name: SG-17 🇸🇬_新加坡
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
+  name: SG-15 🇸🇬_新加坡 (4)
+  server: 158.178.230.113
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
   tls: true
-  servername: www.cloudflare.com
-  sni: www.cloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: 4e0418d648f86141
-- type: vless
-  name: SG-18 🇸🇬_新加坡 (5)
-  server: 119.161.102.60
-  port: 12960
-  uuid: d18884a7-5319-4e12-96d1-aba749b91b35
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: www.microsoft.com
-  sni: www.microsoft.com
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
   skip-cert-verify: false
   client-fingerprint: chrome
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: f1d06fbb
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
 - type: vless
-  name: SG-19 🇸🇬_新加坡 (6)
-  server: chuixuevl5.blowingsnowclouds.cc
+  name: SG-16 🇸🇬_新加坡 (5)
+  server: 43.170.8.95
   port: 443
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-  flow: xtls-rprx-vision
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   udp: true
   tls: true
-  servername: download-porter.hoyoverse.com
-  sni: download-porter.hoyoverse.com
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
   skip-cert-verify: false
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 230FTZ3Ru5jE7nCLs4KAhEQiBM_EpBp7O9_NG3u7ERc
-    short-id: d5740dcf
-- type: vless
-  name: SG-20 🇸🇬_新加坡 (7)
-  server: chuixuevl6.blowingsnowclouds.cc
-  port: 443
-  uuid: 32931daa-15d3-48e6-b5ca-fa51ea3af879
-  flow: xtls-rprx-vision
-  udp: true
-  tls: true
-  servername: download-porter.hoyoverse.com
-  sni: download-porter.hoyoverse.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  reality-opts:
-    public-key: NuSMwFxLxd9qfns2RiEYN-fJ-UUqbzQbmNSO9RAPzRc
-    short-id: e49dd779
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- cipher: aes-256-gcm
+  name: SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- name: SG-20 新加坡 016
+  type: vmess
+  network: ws
+  server: 139.99.61.154
+  port: 80
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 139.99.61.154
+    path: /vmess
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -944,7 +947,86 @@ proxies:
       Host: sd.cbb.j3.ink
     max-early-data: 2560
     path: /go/tags
-- name: SEA-05 泰国 001
+- type: vless
+  name: SEA-05 🇲🇾_马来西亚
+  server: 47.250.81.46
+  port: 2087
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- type: vless
+  name: SEA-06 🇻🇳_越南
+  server: 163.61.74.121
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- type: vless
+  name: SEA-07 🇲🇾_马来西亚 (2)
+  server: 56.68.92.77
+  port: 443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- type: vless
+  name: SEA-08 🇲🇾_马来西亚 (3)
+  server: 76.13.218.192
+  port: 8443
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  udp: true
+  tls: true
+  servername: tvvtvtv.pages.dev
+  sni: tvvtvtv.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tvvtvtv.pages.dev
+- type: vless
+  name: SEA-09 🇻🇳_越南 (2)
+  server: 103.162.14.250
+  port: 25272
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  sni: www.cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+    short-id: f3a10622fe
+- name: SEA-10 泰国 001
   type: vmess
   network: ws
   server: cacerts.digicert.com
@@ -958,7 +1040,7 @@ proxies:
     headers:
       Host: sg1-v2ray.sshkit.org
     path: /sshkit/1736960111/63859b5b38f53/
-- name: SEA-06 菲律宾 001
+- name: SEA-11 菲律宾 001
   type: vmess
   network: ws
   server: 120.28.10.46
@@ -971,7 +1053,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: SEA-07 泰国 002
+- name: SEA-12 泰国 002
   type: vmess
   network: ws
   server: 119.59.98.39
@@ -985,15 +1067,6 @@ proxies:
     headers:
       Host: www.98666598.xyz
     path: /path/191019072927
-- name: SEA-08 马来西亚 002
-  type: vmess
-  network: tcp
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
 - name: 'OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   network: ws
   port: 14430
@@ -1403,10 +1476,10 @@ proxy-groups:
   - JP-19 日本 049
   - JP-20 日本 050
   - JP-21 日本 053
-  - JP-22 🇯🇵_日本 (2)
-  - JP-23 🇯🇵_日本 (3)
-  - JP-24 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - JP-25 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - JP-22 🇯🇵_日本 (5)
+  - JP-23 🇯🇵_日本 (6)
+  - JP-24 🇯🇵_日本 (8)
+  - JP-25 🇯🇵_日本 (10)
   - SG-01 🇸🇬[www.v2nodes.com] vless-SG-2...
   - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   - 'SG-03 🇸🇬[www.v2nodes.com] vless-SG #2'
@@ -1417,16 +1490,16 @@ proxy-groups:
   - 'SG-08 🇸🇬 新加坡 | SGP #2'
   - 'SG-09 🇸🇬 新加坡 | SGP #4'
   - 'SG-10 🇸🇬 新加坡 | SGP #5'
-  - SG-11 🇸🇬 新加坡 | SGP 2
-  - SG-12 新加坡 001
-  - SG-13 新加坡 004
-  - SG-14 🇸🇬_新加坡 (2)
-  - SG-15 🇸🇬_新加坡 (3)
-  - SG-16 🇸🇬_新加坡 (4)
-  - SG-17 🇸🇬_新加坡
-  - SG-18 🇸🇬_新加坡 (5)
-  - SG-19 🇸🇬_新加坡 (6)
-  - SG-20 🇸🇬_新加坡 (7)
+  - SG-11 新加坡 001
+  - SG-12 新加坡 004
+  - SG-13 🇸🇬_新加坡 (2)
+  - SG-14 🇸🇬_新加坡 (3)
+  - SG-15 🇸🇬_新加坡 (4)
+  - SG-16 🇸🇬_新加坡 (5)
+  - SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-20 新加坡 016
   - 'US-01 🇺🇸[www.v2nodes.com] vless-US-1... #2'
   - 'US-02 🇺🇸[www.v2nodes.com] vless-US-1... #3'
   - US-03 🇺🇸[www.v2nodes.com] trojan-US-...
@@ -1451,10 +1524,14 @@ proxy-groups:
   - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 'SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - SEA-04 马来西亚 001
-  - SEA-05 泰国 001
-  - SEA-06 菲律宾 001
-  - SEA-07 泰国 002
-  - SEA-08 马来西亚 002
+  - SEA-05 🇲🇾_马来西亚
+  - SEA-06 🇻🇳_越南
+  - SEA-07 🇲🇾_马来西亚 (2)
+  - SEA-08 🇲🇾_马来西亚 (3)
+  - SEA-09 🇻🇳_越南 (2)
+  - SEA-10 泰国 001
+  - SEA-11 菲律宾 001
+  - SEA-12 泰国 002
   - 'OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 'OTH-02 🇦🇪[www.v2nodes.com] vless-AE-1... #2'
   - OTH-03 🇧🇾[www.v2nodes.com] vless-BY-1...
@@ -1518,10 +1595,10 @@ proxy-groups:
   - JP-19 日本 049
   - JP-20 日本 050
   - JP-21 日本 053
-  - JP-22 🇯🇵_日本 (2)
-  - JP-23 🇯🇵_日本 (3)
-  - JP-24 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - JP-25 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - JP-22 🇯🇵_日本 (5)
+  - JP-23 🇯🇵_日本 (6)
+  - JP-24 🇯🇵_日本 (8)
+  - JP-25 🇯🇵_日本 (10)
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 新加坡
@@ -1537,16 +1614,16 @@ proxy-groups:
   - 'SG-08 🇸🇬 新加坡 | SGP #2'
   - 'SG-09 🇸🇬 新加坡 | SGP #4'
   - 'SG-10 🇸🇬 新加坡 | SGP #5'
-  - SG-11 🇸🇬 新加坡 | SGP 2
-  - SG-12 新加坡 001
-  - SG-13 新加坡 004
-  - SG-14 🇸🇬_新加坡 (2)
-  - SG-15 🇸🇬_新加坡 (3)
-  - SG-16 🇸🇬_新加坡 (4)
-  - SG-17 🇸🇬_新加坡
-  - SG-18 🇸🇬_新加坡 (5)
-  - SG-19 🇸🇬_新加坡 (6)
-  - SG-20 🇸🇬_新加坡 (7)
+  - SG-11 新加坡 001
+  - SG-12 新加坡 004
+  - SG-13 🇸🇬_新加坡 (2)
+  - SG-14 🇸🇬_新加坡 (3)
+  - SG-15 🇸🇬_新加坡 (4)
+  - SG-16 🇸🇬_新加坡 (5)
+  - SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-20 新加坡 016
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 美国
@@ -1581,10 +1658,14 @@ proxy-groups:
   - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 'SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - SEA-04 马来西亚 001
-  - SEA-05 泰国 001
-  - SEA-06 菲律宾 001
-  - SEA-07 泰国 002
-  - SEA-08 马来西亚 002
+  - SEA-05 🇲🇾_马来西亚
+  - SEA-06 🇻🇳_越南
+  - SEA-07 🇲🇾_马来西亚 (2)
+  - SEA-08 🇲🇾_马来西亚 (3)
+  - SEA-09 🇻🇳_越南 (2)
+  - SEA-10 泰国 001
+  - SEA-11 菲律宾 001
+  - SEA-12 泰国 002
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 其他
