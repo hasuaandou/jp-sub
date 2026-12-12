@@ -170,188 +170,21 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: JP-13 日本 037
+- name: JP-13 日本 038
   type: vless
-  network: ws
-  server: 207.65.189.9
+  network: tcp
+  server: 133.167.38.153
   port: 443
-  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
-  servername: spsudu.pages.dev
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: spsudu.pages.dev
-    path: /
-- name: JP-14 日本 039
-  type: vless
-  network: grpc
-  server: static-7wpa.sagereef.org
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  servername: static-7wpa.sagereef.org
+  uuid: 2e8a036a-f353-4de7-8889-32eadb936822
+  servername: glc-jp1.windowsupdatea.com
   skip-cert-verify: false
   tls: true
   udp: true
   tfo: false
   client-fingerprint: chrome
-- name: JP-15 日本 040
-  type: vless
-  network: grpc
-  server: store-s73x.sagereef.org
-  port: 443
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  servername: store-s73x.sagereef.org
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-- name: JP-16 日本 043
-  type: vless
-  network: ws
-  server: 151.101.109.223
-  port: 443
-  uuid: c8541f02-4efd-401d-beb7-dc017b12ee94
-  servername: pan1.global.ssl.fastly.net
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  tfo: false
-  ws-opts:
-    headers:
-      Host: pan1.global.ssl.fastly.net
-    path: /
-- name: JP-17 日本 052
-  type: vless
-  network: ws
-  server: 139.162.91.182
-  port: 443
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- name: JP-18 日本 053
-  type: vless
-  network: ws
-  server: 172.105.197.24
-  port: 443
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- name: JP-19 日本 054
-  type: vless
-  network: ws
-  server: 45.76.100.165
-  port: 443
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
+  flow: xtls-rprx-vision
 - type: vless
-  name: JP-20 🇯🇵_日本 (2)
-  server: 140.83.53.180
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v1n3.11676767.xyz
-  sni: v1n3.11676767.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-- type: vless
-  name: JP-21 🇯🇵_日本 (3)
-  server: 141.11.138.167
-  port: 443
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  tls: true
-  servername: iok.yunn.me
-  sni: iok.yunn.me
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-- type: vless
-  name: JP-22 🇯🇵_日本 (4)
-  server: 62.106.70.68
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: JP-23 🇯🇵_日本 (5)
-  server: 3.112.67.101
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: tvvtvtv.pages.dev
-  sni: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- type: vless
-  name: JP-24 🇯🇵_日本 (6)
-  server: 167.179.77.74
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v1n3.11676767.xyz
-  sni: v1n3.11676767.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /go.php/products
-    headers:
-      Host: v1n3.11676767.xyz
-- type: vless
-  name: JP-25 🇯🇵_日本 (7)
+  name: JP-14 🇯🇵_日本
   server: 13.196.179.169
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -366,6 +199,84 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
+- type: vless
+  name: JP-15 🇯🇵_日本 (4)
+  server: 116.206.93.33
+  port: 443
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+- cipher: aes-256-gcm
+  name: JP-16 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  password: '123456'
+  port: 5555
+  server: 47.245.40.193
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-17 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
+- name: JP-18 日本 034
+  type: vmess
+  network: tcp
+  server: 146.56.112.110
+  port: 8888
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  udp: true
+  alterId: 0
+  cipher: auto
+- cipher: aes-256-gcm
+  name: JP-19 Japan_Tokyo_ss_1058
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-20 Japan_Tokyo_ss_1059
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-21 Japan_Tokyo_ss_1060
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-22 Japan_Tokyo_ss_1061
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-23 Japan_Tokyo_ss_1062
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-24 Japan_Tokyo_ss_1063
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: JP-25 Japan_Tokyo_ss_1064
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
 - name: 'SG-01 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 2052
@@ -972,100 +883,7 @@ proxies:
       Host: sd.cbb.j3.ink
     max-early-data: 2560
     path: /go/tags
-- type: vless
-  name: SEA-05 🇻🇳_越南
-  server: 163.61.74.121
-  port: 443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: tvvtvtv.pages.dev
-  sni: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- type: vless
-  name: SEA-06 🇮🇩_印度尼西亚
-  server: 43.229.254.71
-  port: 443
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  udp: true
-  tls: true
-  servername: v1n3.11676767.xyz
-  sni: v1n3.11676767.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /picture/lessons
-    headers:
-      Host: v1n3.11676767.xyz
-- type: vless
-  name: SEA-07 🇹🇭_泰国
-  server: 103.107.53.42
-  port: 443
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  udp: true
-  tls: true
-  servername: iok.yunn.me
-  sni: iok.yunn.me
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
-    headers:
-      Host: iok.yunn.me
-- type: vless
-  name: SEA-08 🇲🇾_马来西亚 (2)
-  server: 47.250.81.46
-  port: 2087
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: tvvtvtv.pages.dev
-  sni: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- type: vless
-  name: SEA-09 🇲🇾_马来西亚 (3)
-  server: 76.13.218.192
-  port: 8443
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  udp: true
-  tls: true
-  servername: tvvtvtv.pages.dev
-  sni: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: tvvtvtv.pages.dev
-- name: SEA-10 泰国 002
-  type: vmess
-  network: ws
-  server: cacerts.digicert.com
-  port: 443
-  uuid: c6747da4-fb2e-4a2a-bdb7-8614bdd6b0b3
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: sg1-v2ray.sshkit.org
-    path: /sshkit/1736960111/63859b5b38f53/
-- name: SEA-11 菲律宾 001
+- name: SEA-05 菲律宾 001
   type: vmess
   network: ws
   server: 120.28.10.46
@@ -1078,7 +896,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: SEA-12 泰国 003
+- name: SEA-06 泰国 001
   type: vmess
   network: ws
   server: 119.59.98.39
@@ -1478,19 +1296,19 @@ proxy-groups:
   - JP-10 日本 021
   - JP-11 日本 028
   - JP-12 日本 029
-  - JP-13 日本 037
-  - JP-14 日本 039
-  - JP-15 日本 040
-  - JP-16 日本 043
-  - JP-17 日本 052
-  - JP-18 日本 053
-  - JP-19 日本 054
-  - JP-20 🇯🇵_日本 (2)
-  - JP-21 🇯🇵_日本 (3)
-  - JP-22 🇯🇵_日本 (4)
-  - JP-23 🇯🇵_日本 (5)
-  - JP-24 🇯🇵_日本 (6)
-  - JP-25 🇯🇵_日本 (7)
+  - JP-13 日本 038
+  - JP-14 🇯🇵_日本
+  - JP-15 🇯🇵_日本 (4)
+  - JP-16 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - JP-17 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - JP-18 日本 034
+  - JP-19 Japan_Tokyo_ss_1058
+  - JP-20 Japan_Tokyo_ss_1059
+  - JP-21 Japan_Tokyo_ss_1060
+  - JP-22 Japan_Tokyo_ss_1061
+  - JP-23 Japan_Tokyo_ss_1062
+  - JP-24 Japan_Tokyo_ss_1063
+  - JP-25 Japan_Tokyo_ss_1064
   - 'SG-01 🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG #1'
   - 'SG-03 🇸🇬[www.v2nodes.com] vless-SG #2'
@@ -1535,14 +1353,8 @@ proxy-groups:
   - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
   - SEA-03 🇻🇳 越南 | VNM
   - SEA-04 马来西亚 001
-  - SEA-05 🇻🇳_越南
-  - SEA-06 🇮🇩_印度尼西亚
-  - SEA-07 🇹🇭_泰国
-  - SEA-08 🇲🇾_马来西亚 (2)
-  - SEA-09 🇲🇾_马来西亚 (3)
-  - SEA-10 泰国 002
-  - SEA-11 菲律宾 001
-  - SEA-12 泰国 003
+  - SEA-05 菲律宾 001
+  - SEA-06 泰国 001
   - OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1...
   - 'OTH-02 🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - OTH-03 🇨🇾[www.v2nodes.com] vless-CY-1...
@@ -1597,19 +1409,19 @@ proxy-groups:
   - JP-10 日本 021
   - JP-11 日本 028
   - JP-12 日本 029
-  - JP-13 日本 037
-  - JP-14 日本 039
-  - JP-15 日本 040
-  - JP-16 日本 043
-  - JP-17 日本 052
-  - JP-18 日本 053
-  - JP-19 日本 054
-  - JP-20 🇯🇵_日本 (2)
-  - JP-21 🇯🇵_日本 (3)
-  - JP-22 🇯🇵_日本 (4)
-  - JP-23 🇯🇵_日本 (5)
-  - JP-24 🇯🇵_日本 (6)
-  - JP-25 🇯🇵_日本 (7)
+  - JP-13 日本 038
+  - JP-14 🇯🇵_日本
+  - JP-15 🇯🇵_日本 (4)
+  - JP-16 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  - JP-17 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - JP-18 日本 034
+  - JP-19 Japan_Tokyo_ss_1058
+  - JP-20 Japan_Tokyo_ss_1059
+  - JP-21 Japan_Tokyo_ss_1060
+  - JP-22 Japan_Tokyo_ss_1061
+  - JP-23 Japan_Tokyo_ss_1062
+  - JP-24 Japan_Tokyo_ss_1063
+  - JP-25 Japan_Tokyo_ss_1064
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 新加坡
@@ -1669,14 +1481,8 @@ proxy-groups:
   - SEA-02 🇲🇾[www.v2nodes.com] trojan-MY-...
   - SEA-03 🇻🇳 越南 | VNM
   - SEA-04 马来西亚 001
-  - SEA-05 🇻🇳_越南
-  - SEA-06 🇮🇩_印度尼西亚
-  - SEA-07 🇹🇭_泰国
-  - SEA-08 🇲🇾_马来西亚 (2)
-  - SEA-09 🇲🇾_马来西亚 (3)
-  - SEA-10 泰国 002
-  - SEA-11 菲律宾 001
-  - SEA-12 泰国 003
+  - SEA-05 菲律宾 001
+  - SEA-06 泰国 001
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 其他
