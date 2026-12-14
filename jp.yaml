@@ -191,52 +191,58 @@ proxies:
   client-fingerprint: chrome
   flow: xtls-rprx-vision
 - type: vless
-  name: JP-15 日本
-  server: 116.206.93.33
+  name: JP-15 🇯🇵_日本 (5)
+  server: 139.162.91.182
   port: 443
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: JP-16 🇯🇵_日本 (6)
+  server: 45.76.100.165
+  port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  sni: itunes.apple.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  name: JP-17 🇯🇵_日本
+  server: 31.76.91.98
+  port: 443
+  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: www.apple.com
-  sni: www.apple.com
+  servername: fuji.etherhub.cc
+  sni: fuji.etherhub.cc
   skip-cert-verify: false
-  client-fingerprint: safari
+  client-fingerprint: chrome
   reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-- type: vless
-  name: JP-16 日本 (2)
-  server: 62.106.70.68
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- type: vless
-  name: JP-17 日本 (3)
-  server: 5.104.83.202
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  servername: jp3.yohototo.top
-  sni: jp3.yohototo.top
-  skip-cert-verify: false
-  client-fingerprint: unsafe
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
+    short-id: bd6f67b6b2152b45
 - cipher: aes-256-gcm
   name: JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625...
   password: '123456'
@@ -434,7 +440,7 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - type: vless
-  name: SG-13 新加坡
+  name: SG-13 🇸🇬_新加坡 (3)
   server: 43.170.8.95
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
@@ -443,26 +449,58 @@ proxies:
   servername: jp3.yohototo.top
   sni: jp3.yohototo.top
   skip-cert-verify: false
-  client-fingerprint: unsafe
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+- type: vless
+  name: SG-14 🇸🇬_新加坡
+  server: 66.90.116.78
+  port: 443
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: www.apple.com
+  sni: www.apple.com
+  skip-cert-verify: false
+  client-fingerprint: safari
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+- type: trojan
+  name: SG-15 🇸🇬_新加坡 (4)
+  server: 45.135.228.80
+  port: 443
+  password: UX82473651
+  udp: true
+  tls: true
+  servername: faithful-lemming.otter826.click
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: false
+- name: SG-16 Singapore_Singapore_trojan_10124
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - cipher: aes-256-gcm
-  name: SG-14 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  name: SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: 'SG-15 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  name: 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: 'SG-16 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  name: 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
@@ -815,7 +853,23 @@ proxies:
       Host: sd.cbb.j3.ink
     max-early-data: 2560
     path: /go/tags
-- name: SEA-07 菲律宾 001
+- type: vless
+  name: SEA-07 🇹🇭_泰国
+  server: 103.107.53.42
+  port: 443
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  udp: true
+  tls: true
+  servername: iok.yunn.me
+  sni: iok.yunn.me
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+    headers:
+      Host: iok.yunn.me
+- name: SEA-08 菲律宾 001
   type: vmess
   network: ws
   server: 120.28.10.46
@@ -828,7 +882,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: SEA-08 泰国 001
+- name: SEA-09 泰国 001
   type: vmess
   network: ws
   server: 119.59.98.39
@@ -1226,9 +1280,9 @@ proxy-groups:
   - JP-12 日本 028
   - JP-13 日本 029
   - JP-14 日本 038
-  - JP-15 日本
-  - JP-16 日本 (2)
-  - JP-17 日本 (3)
+  - JP-15 🇯🇵_日本 (5)
+  - JP-16 🇯🇵_日本 (6)
+  - JP-17 🇯🇵_日本
   - JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625...
   - 'JP-19 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
   - 'JP-20 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
@@ -1249,10 +1303,13 @@ proxy-groups:
   - SG-10 🇸🇬 新加坡 | SGP
   - SG-11 新加坡 001
   - SG-12 新加坡 004
-  - SG-13 新加坡
-  - SG-14 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 'SG-15 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - 'SG-16 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-13 🇸🇬_新加坡 (3)
+  - SG-14 🇸🇬_新加坡
+  - SG-15 🇸🇬_新加坡 (4)
+  - SG-16 Singapore_Singapore_trojan_10124
+  - SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   - 'US-01 🇺🇸[www.v2nodes.com] vless-US-1... #1'
   - US-02 🇺🇸[www.v2nodes.com] trojan-US-...
   - 'US-03 🇺🇸 美国 | USA #1'
@@ -1279,8 +1336,9 @@ proxy-groups:
   - 'SEA-04 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - SEA-05 🇵🇭[www.v2nodes.com] trojan-PH-...
   - SEA-06 马来西亚 001
-  - SEA-07 菲律宾 001
-  - SEA-08 泰国 001
+  - SEA-07 🇹🇭_泰国
+  - SEA-08 菲律宾 001
+  - SEA-09 泰国 001
   - OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1...
   - OTH-02 🇭🇰[www.v2nodes.com] vless-HK
   - OTH-03 🇩🇪[www.v2nodes.com] vless-DE-1...
@@ -1337,9 +1395,9 @@ proxy-groups:
   - JP-12 日本 028
   - JP-13 日本 029
   - JP-14 日本 038
-  - JP-15 日本
-  - JP-16 日本 (2)
-  - JP-17 日本 (3)
+  - JP-15 🇯🇵_日本 (5)
+  - JP-16 🇯🇵_日本 (6)
+  - JP-17 🇯🇵_日本
   - JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625...
   - 'JP-19 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
   - 'JP-20 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
@@ -1365,10 +1423,13 @@ proxy-groups:
   - SG-10 🇸🇬 新加坡 | SGP
   - SG-11 新加坡 001
   - SG-12 新加坡 004
-  - SG-13 新加坡
-  - SG-14 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 'SG-15 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - 'SG-16 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-13 🇸🇬_新加坡 (3)
+  - SG-14 🇸🇬_新加坡
+  - SG-15 🇸🇬_新加坡 (4)
+  - SG-16 Singapore_Singapore_trojan_10124
+  - SG-17 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-18 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-19 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 美国
@@ -1405,8 +1466,9 @@ proxy-groups:
   - 'SEA-04 🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - SEA-05 🇵🇭[www.v2nodes.com] trojan-PH-...
   - SEA-06 马来西亚 001
-  - SEA-07 菲律宾 001
-  - SEA-08 泰国 001
+  - SEA-07 🇹🇭_泰国
+  - SEA-08 菲律宾 001
+  - SEA-09 泰国 001
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 其他
