@@ -3,24 +3,14 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- name: JP-01 日本 002
-  type: trojan
-  network: ws
-  server: 172.104.120.92
+- name: JP-01 🇯🇵 日本 | JPN 2
+  server: logical-kodiak.otter826.click
   port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  servername: hhcm.hhxaf.cc.cd
-  skip-cert-verify: false
-  sni: hhcm.hhxaf.cc.cd
-  allowInsecure: '0'
-  fp: chrome
-  security: tls
-  ech: cloudflare-ech.com+https://dns.alidns.com/dns-query
-  insecure: '0'
-  ws-opts:
-    headers:
-      Host: hhcm.hhxaf.cc.cd
-    path: /
+  type: trojan
+  password: UX82473651
+  sni: logical-kodiak.otter826.click
+  skip-cert-verify: true
+  udp: true
 - name: JP-02 日本 003
   type: trojan
   network: ws
@@ -170,92 +160,158 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: JP-13 日本 038
+- name: JP-13 日本 035
   type: vless
-  network: tcp
-  server: 133.167.38.153
+  network: ws
+  server: 139.162.91.182
   port: 443
-  uuid: 2e8a036a-f353-4de7-8889-32eadb936822
-  servername: glc-jp1.windowsupdatea.com
-  skip-cert-verify: false
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  servername: itunes.apple.com
+  skip-cert-verify: true
   tls: true
   udp: true
   tfo: false
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-14 日本 036
+  type: vless
+  network: ws
+  server: 172.105.197.24
+  port: 443
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-15 日本 037
+  type: vless
+  network: ws
+  server: 45.76.100.165
+  port: 443
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-16 日本 038
+  type: vless
+  network: ws
+  server: 139.162.91.137
+  port: 443
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-17 日本 039
+  type: vless
+  network: ws
+  server: 139.162.91.209
+  port: 443
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-18 日本 040
+  type: vless
+  network: ws
+  server: 139.162.91.235
+  port: 443
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  client-fingerprint: chrome
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- name: JP-19 日本 044
+  type: vless
+  network: ws
+  server: 151.101.109.223
+  port: 443
+  uuid: c8541f02-4efd-401d-beb7-dc017b12ee94
+  servername: pan1.global.ssl.fastly.net
+  skip-cert-verify: true
+  tls: true
+  udp: true
+  tfo: false
+  ws-opts:
+    headers:
+      Host: pan1.global.ssl.fastly.net
+    path: /
+- name: JP-20 日本 045
+  type: vless
+  network: grpc
+  server: 160.21.150.180
+  port: 2083
+  uuid: e3a869b9-b2cd-4070-a209-0e7ada53de9c
+  skip-cert-verify: false
+  tls: true
+  udp: true
+  tfo: false
 - cipher: aes-256-gcm
-  name: JP-14 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  name: JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
   password: '123456'
   port: 5555
   server: 8.209.245.25
   type: ss
 - cipher: aes-256-gcm
-  name: 'JP-15 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  name: 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
   password: '123456'
   port: 5555
   server: 8.216.16.102
   type: ss
 - cipher: aes-256-gcm
-  name: 'JP-16 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  name: 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   password: '123456'
   port: 5555
   server: 8.216.18.167
   type: ss
-- cipher: aes-256-gcm
-  name: 'JP-17 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-19 🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-20 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-- cipher: aes-256-gcm
-  name: 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-- name: SG-01 🇸🇬[www.v2nodes.com] vless-SG
+- name: SG-01 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -286,13 +342,31 @@ proxies:
   tls: false
   type: vless
   uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-- name: 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+- name: 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  port: 52014
+  server: 149.88.106.72
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 'SG-05 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  network: ws
+  port: 443
+  server: 104.19.0.1
+  servername: orc.a56.me
+  tls: true
+  type: vless
+  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
+  ws-opts:
+    headers:
+      Host: orc.a56.me
+    path: /cdnws
+- name: 'SG-06 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   port: 443
   server: 5.34.177.164
   tls: false
   type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-- name: 'SG-05 🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+- name: 'SG-07 🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -304,7 +378,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: SG-06 新加坡 001
+- name: SG-08 新加坡 001
   type: trojan
   network: ws
   server: 103.25.202.114
@@ -316,7 +390,7 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: SG-07 新加坡 004
+- name: SG-09 新加坡 004
   type: trojan
   network: ws
   server: 139.162.62.195
@@ -328,53 +402,52 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: SG-08 新加坡 014
-  type: vless
-  network: grpc
-  server: all.tellmethetrue.shop
-  port: 443
-  uuid: 401374e6-df77-41fb-f638-dad8184f175b
-  servername: pqh23v8.hiddendom.shop
-  skip-cert-verify: false
-  tls: true
-  udp: true
-  tfo: false
 - cipher: aes-256-gcm
-  name: SG-09 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  name: SG-10 🇸🇬[www.v2nodes.com] ss-SG-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
 - cipher: aes-256-gcm
-  name: SG-10 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  name: SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 'SG-12 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: 'SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  name: 'SG-13 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
-- alterId: 0
-  cipher: auto
-  name: SG-12 🇸🇬 新加坡|@ripaojiedian
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: SG-14 新加坡 012
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: SG-13 新加坡3|@ripaojiedian
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
+  network: tcp
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+- name: SG-15 新加坡 018
+  type: vmess
+  network: ws
+  server: 139.99.61.154
+  port: 80
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 139.99.61.154
+    path: /vmess
 - alpn:
   - http/1.1
   client-fingerprint: android
@@ -461,13 +534,26 @@ proxies:
     mode: auto
     path: /lvKbz0Hvz8bNnHQaCDd
   xudp: true
-- name: US-06 ProxyPool | 🇺🇸 美国 | USA 3
-  server: 68.67.199.241
+- name: US-06 ProxyPool | 🇺🇸 美国 | USA 6
+  server: 45.128.131.24
+  port: 443
+  type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+    short-id: a8
+  servername: blueridgelink.top
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- name: US-07 ProxyPool | 🇺🇸 美国 | USA 12
+  server: 76.9.109.34
   port: 52014
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  packet-encoding: xudp
   flow: xtls-rprx-vision
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
@@ -475,8 +561,21 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
   network: tcp
+- name: US-08 ProxyPool | 🇺🇸 美国 | USA 14
+  server: workable-monster-18048-2053.box.upstash.dev
+  port: 443
+  type: vless
+  uuid: 538b9977-6669-42f9-b6c9-7457ecd017df
+  tls: true
+  servername: workable-monster-18048-2053.box.upstash.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: workable-monster-18048-2053.box.upstash.dev
   udp: true
-- name: US-07 美国 009
+- name: US-09 美国 028
   type: trojan
   network: ws
   server: 23.227.38.11
@@ -488,7 +587,7 @@ proxies:
     headers:
       Host: syndication-statutes-wanted-logo.trycloudflare.com
     path: /argox-tr
-- name: US-08 美国 075
+- name: US-10 美国 094
   type: trojan
   network: ws
   server: 156.246.91.9
@@ -500,7 +599,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: US-09 美国 080
+- name: US-11 美国 099
   type: vless
   network: ws
   server: 161.33.3.222
@@ -521,7 +620,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
     path: /
-- name: US-10 美国 081
+- name: US-12 美国 100
   type: vless
   network: ws
   server: 138.2.62.8
@@ -535,7 +634,7 @@ proxies:
     headers:
       Host: t1s1.rittbo.kdns.fr
     path: /
-- name: US-11 美国 083
+- name: US-13 美国 102
   type: trojan
   network: tcp
   server: 207.126.167.150
@@ -544,7 +643,7 @@ proxies:
   skip-cert-verify: true
   sni: 207.126.167.150
   client-fingerprint: chrome
-- name: US-12 美国 084
+- name: US-14 美国 103
   type: trojan
   network: ws
   server: 162.159.60.167
@@ -557,7 +656,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: US-13 美国 086
+- name: US-15 美国 105
   type: trojan
   network: ws
   server: 172.64.157.230
@@ -570,7 +669,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: US-14 美国 087
+- name: US-16 美国 106
   type: trojan
   network: ws
   server: 172.64.38.50
@@ -583,7 +682,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: US-15 美国 088
+- name: US-17 美国 107
   type: trojan
   network: ws
   server: 104.16.72.101
@@ -594,7 +693,7 @@ proxies:
     headers:
       Host: space.byu.id.yxls.eu.cc
     path: /us-gllc
-- name: US-16 美国 089
+- name: US-18 美国 108
   type: trojan
   network: ws
   server: 172.64.53.74
@@ -607,7 +706,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: US-17 美国 090
+- name: US-19 美国 109
   type: trojan
   network: ws
   server: 104.18.43.29
@@ -620,7 +719,7 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: US-18 美国 093
+- name: US-20 美国 112
   type: trojan
   network: ws
   server: 45.63.89.102
@@ -633,75 +732,41 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: US-19 美国 094
-  type: trojan
-  network: ws
-  server: blog.webex.com
-  port: 443
-  password: afbcd89a-5a90-4a44-a42a-be08f444aa3f
-  skip-cert-verify: false
-  sni: unnes.ac.id.yxls.eu.cc
-  ws-opts:
-    headers:
-      Host: unnes.ac.id.yxls.eu.cc
-    path: /br-orcl
-- name: US-20 美国 096
-  type: trojan
-  network: ws
-  server: 64.186.231.175
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  skip-cert-verify: true
-  udp: true
-  sni: tjsp.hhxaf.cc.cd
-  ws-opts:
-    headers:
-      Host: tjsp.hhxaf.cc.cd
-    path: /
-- name: SEA-01 🇹🇭[www.v2nodes.com] vless-TH-1...
-  network: ws
-  port: 80
-  server: aisplay.ais.co.th
-  servername: aisplay.ais.co.th
-  tls: false
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  ws-opts:
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-    path: /put
-- name: SEA-02 🇻🇳[www.v2nodes.com] vless-VN-1...
+- name: SEA-01 🇻🇳[www.v2nodes.com] vless-VN-1...
   port: 2086
   server: 150.95.109.109
   tls: false
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-- name: SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-...
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  port: 443
-  server: 47.250.84.25
-  type: trojan
-- name: SEA-04 🇻🇳 越南 | VNM
-  server: 103.162.14.250
-  port: 25272
+- name: SEA-02 🇰🇭 柬埔寨 | KHM
+  server: 164.37.216.16
+  port: 52014
   type: vless
-  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
-    short-id: f3a10622fe
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-  network: http
-  http-opts:
-    method: GET
-    path:
-    - /
-    headers:
-      Host:
-      - www.cloudflare.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
   udp: true
-- name: SEA-05 马来西亚 001
+- name: SEA-03 🇹🇭 泰国 | THA
+  server: 170.62.194.104
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: SEA-04 马来西亚 001
   type: vless
   network: ws
   server: 8.39.125.143
@@ -720,28 +785,40 @@ proxies:
     max-early-data: 2560
     path: /go/tags
 - cipher: aes-256-gcm
-  name: SEA-06 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  name: SEA-05 🇲🇾[www.v2nodes.com] ss-MY-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.3.33
   type: ss
 - cipher: aes-256-gcm
-  name: SEA-07 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  name: SEA-06 🇻🇳[www.v2nodes.com] ss-VN-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 123.31.38.177
   type: ss
-- alterId: 0
+- name: SEA-07 马来西亚 002
+  type: vmess
+  network: tcp
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+  skip-cert-verify: true
+  alterId: 0
   cipher: auto
-  name: SEA-08 🇰🇭 柬埔寨 | KHM
-  port: 1270
-  server: 164.37.216.17
-  servername: xmfhlpy.com
+- name: SEA-08 泰国 002
+  type: vmess
+  network: ws
+  server: cacerts.digicert.com
+  port: 443
+  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
   skip-cert-verify: true
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: la.awsbest.com
+    path: /shares
 - name: SEA-09 菲律宾 001
   type: vmess
   network: ws
@@ -755,7 +832,7 @@ proxies:
     headers:
       Host: sazgar.serveirc.com
     path: /
-- name: SEA-10 泰国 001
+- name: SEA-10 泰国 003
   type: vmess
   network: ws
   server: 119.59.98.39
@@ -769,7 +846,7 @@ proxies:
     headers:
       Host: www.98666598.xyz
     path: /path/191019072927
-- name: OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1...
+- name: OTH-01 🏳[www.v2nodes.com] vless-
   network: ws
   port: 14430
   server: 95.174.68.188
@@ -781,14 +858,26 @@ proxies:
     headers:
       Host: 95.174.68.188
     path: /vless
-- name: OTH-02 🏳[www.v2nodes.com] vless-
+- name: OTH-02 🇦🇪[www.v2nodes.com] vless-AE-1...
+  network: ws
+  port: 22573
+  server: 84.235.244.108
+  servername: uae.unixzone.us
+  tls: false
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  ws-opts:
+    headers:
+      Host: uae.unixzone.us
+    path: /
+- name: 'OTH-03 🏳[www.v2nodes.com] vless- #1'
   port: 443
   server: 195.206.235.74
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
 - client-fingerprint: chrome
-  name: OTH-03 🇨🇦[www.v2nodes.com] vless-CA-1...
+  name: OTH-04 🇨🇦[www.v2nodes.com] vless-CA-1...
   network: ws
   port: 8443
   server: 104.26.14.111
@@ -800,10 +889,23 @@ proxies:
     headers:
       Host: lfk45ky1.zibayeman.com
     path: /
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: r7Kp4mN9tQ2v
+  name: OTH-05 🇨🇿 捷克 | CZE
+  network: grpc
+  port: 443
+  server: 189.74.118.19
+  servername: api.visteno.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
 - client-fingerprint: qq
   grpc-opts:
     grpc-service-name: lqf494l6wg00q71y
-  name: OTH-04 🇫🇮[www.v2nodes.com] vless-FI-1...
+  name: OTH-06 🇫🇮[www.v2nodes.com] vless-FI-1...
   network: grpc
   port: 443
   server: 187.55.160.9
@@ -811,7 +913,7 @@ proxies:
   tls: true
   type: vless
   uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
-- name: 'OTH-05 🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+- name: 'OTH-07 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -823,19 +925,19 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- name: 'OTH-06 🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+- name: OTH-08 🇬🇧[www.v2nodes.com] vless-GB-1...
   port: 4443
   server: 57.129.131.200
   tls: false
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 'OTH-07 🏳[www.v2nodes.com] vless- #1'
+- name: 'OTH-09 🏳[www.v2nodes.com] vless- #2'
   port: 443
   server: 23.175.24.62
   tls: false
   type: vless
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- name: OTH-08 🇰🇷[www.v2nodes.com] vless-KR-1...
+- name: 'OTH-10 🏳[www.v2nodes.com] vless- #3'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -844,7 +946,7 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: OTH-09 🇱🇰[www.v2nodes.com] vless-LK-7...
+- name: OTH-11 🇱🇰[www.v2nodes.com] vless-LK-7...
   network: ws
   port: 8080
   server: 104.16.148.244
@@ -855,7 +957,7 @@ proxies:
     headers:
       Host: free.nadun.store
     path: /
-- name: OTH-10 🇱🇰[www.v2nodes.com] vless-LK-6...
+- name: OTH-12 🇱🇰[www.v2nodes.com] vless-LK-6...
   network: ws
   port: 8080
   server: 172.67.68.157
@@ -871,7 +973,7 @@ proxies:
   client-fingerprint: ios
   grpc-opts:
     grpc-service-name: 3e99d50d5740985d
-  name: 'OTH-11 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  name: 'OTH-13 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   network: grpc
   port: 443
   server: 189.74.114.126
@@ -879,16 +981,37 @@ proxies:
   tls: true
   type: vless
   uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-- name: OTH-12 🇵🇱[www.v2nodes.com] vless-PL-1...
+- name: 'OTH-14 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  port: 80
+  server: sc-thenetherlands1.09vpn.com
+  tls: false
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+  ws-opts:
+    path: /vless/
+- name: OTH-15 🇵🇱[www.v2nodes.com] vless-PL-1...
   port: 443
   server: 144.31.171.12
   tls: true
   type: vless
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+- client-fingerprint: chrome
+  name: 'OTH-16 🏳[www.v2nodes.com] vless- #4'
+  network: ws
+  port: 443
+  server: 104.21.84.217
+  servername: ws.holograms.media
+  tls: true
+  type: vless
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  ws-opts:
+    headers:
+      Host: ws.holograms.media
+    path: /ws
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: 'OTH-13 🏳[www.v2nodes.com] vless- #2'
+  name: OTH-17 🇸🇪[www.v2nodes.com] vless-SE-1...
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -896,13 +1019,13 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 'OTH-14 🏳[www.v2nodes.com] vless- #3'
+- name: 'OTH-18 🏳[www.v2nodes.com] vless- #5'
   port: 443
   server: 163.128.99.186
   tls: false
   type: vless
   uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-- name: 'OTH-15 🏳[www.v2nodes.com] vless- #4'
+- name: 'OTH-19 🏳[www.v2nodes.com] vless- #6'
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -913,8 +1036,20 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- name: 'OTH-16 🇫🇷 法国 | FRA #1'
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+- name: 'OTH-20 🏳[www.v2nodes.com] vless- #7'
+  network: ws
+  port: 80
+  server: aisplay.ais.co.th
+  servername: aisplay.ais.co.th
+  tls: false
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  ws-opts:
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+    path: /put
+- name: 'OTH-21 🇦🇪 阿联酋 | ARE #1'
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
@@ -923,7 +1058,7 @@ proxies:
   udp: true
 - alpn:
   - http/1.1
-  name: 'OTH-17 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  name: 'OTH-22 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -935,114 +1070,6 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: OTH-18 台湾1|@ripaojiedian
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: OTH-19 🇷🇺RU_1|1.0MB/s
-  network: xhttp
-  port: 443
-  server: 82.147.74.6
-  servername: cdn-3.musicboss.eu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
-  xhttp-opts:
-    host: cdn-3.musicboss.eu
-    mode: packet-up
-    path: /api/media/8f2945f2e3ff
-    sc-max-each-post-bytes: 8193
-    uplink-data-key: x-edge-data
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 100-1000
-    x-padding-header: X-Cache
-    x-padding-key: _dc
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: OTH-20 🇫🇮FI_1|2.2MB/s
-  network: ws
-  port: 2096
-  server: moadab-bash-lashi.dunnexa.ir
-  servername: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 76603821-674f-4381-9cac-6c1d69d01d76
-  ws-opts:
-    headers:
-      Host: pdjg2-yns-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: OTH-21 🇩🇪DE_4|3.7MB/s
-  network: xhttp
-  port: 443
-  server: rsvnor.oi6nyeiv51.h1cloud.lol
-  servername: rsvnor.oi6nyeiv51.h1cloud.lol
-  tls: true
-  type: vless
-  udp: true
-  uuid: ac070cea-12f5-418b-8f13-c373835f83f0
-  xhttp-opts:
-    host: rsvnor.oi6nyeiv51.h1cloud.lol
-    mode: packet-up
-    path: /api/v1/bs188248/sync/
-    reuse-settings:
-      c-max-reuse-times: 36-96
-      h-keep-alive-period: 15
-      h-max-request-times: 320-640
-      h-max-reusable-secs: 720-1800
-      max-concurrency: '0'
-      max-connections: '8'
-    sc-max-each-post-bytes: 32768
-    sc-min-posts-interval-ms: 15
-    uplink-chunk-size: 4096
-    uplink-data-key: X-Media-Chunk
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 96-1040
-    x-padding-header: X-Media-Token
-    x-padding-key: _t
-    x-padding-method: tokenish
-    x-padding-obfs-mode: true
-    x-padding-placement: queryInHeader
-  xudp: true
-- client-fingerprint: chrome
-  encryption: mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4
-  name: OTH-22 🇩🇪DE_7|1.1MB/s
-  network: ws
-  port: 443
-  server: bsay.de
-  servername: bsay.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: f40009f7-6cd8-41a7-86cd-d7f59509c05e
-  ws-opts:
-    headers:
-      Host: botw.ircloud.space
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/56.0.2924.87 Safari/537.36
-    path: /ss
-  xudp: true
 - name: HY2-01 🇺🇸139909 | ⚡️Telegram = t.me/S...
   password: qQe1z5kU8kN6SlKnDt9Ru3Qp
   port: 443
@@ -1051,31 +1078,23 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: HY2-02 @VPsave
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  port: 42848
-  server: 171.22.183.158
-  sni: 171.22.183.158
-  tls: false
-  type: hysteria2
-- name: HY2-03 @OutlineReleasedKey
+- name: HY2-02 @OutlineReleasedKey
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   port: 42848
   server: 91.211.27.231
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: HY2-04 🇷🇺248987 | ⚡️Telegram = t.me/S...
+- name: HY2-03 @meliproxyy
   obfs: salamander
   obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
   password: '1798449136'
   port: 443
   server: 84.38.185.57
+  skip-cert-verify: true
   sni: us3.lumacache.com
   tls: false
   type: hysteria2
-- name: HY2-05 🚹97@v2ray_configs_pools
+- name: HY2-04 🚹97@v2ray_configs_pools
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
   server: 108.181.9.242
@@ -1083,9 +1102,30 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
+- name: HY2-05 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  sni: hysteria2.local,us
+  tls: false
+  type: hysteria2
+- name: HY2-06 🇳🇱249345 | ⚡️Telegram = t.me/S...
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  port: 37447
+  server: 31.56.184.37
+  sni: sin.wolfrzb.com
+  tls: false
+  type: hysteria2
+- name: HY2-07 🇱🇻249346 | ⚡️Telegram = t.me/S...
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  port: 8443
+  server: 104.165.205.42
+  sni: speedtestmark.com
+  tls: false
+  type: hysteria2
 - alpn:
   - h3
-  name: HY2-06 @meliproxyy
+  name: HY2-08  ⚜️Join ->[Telegram:tik7net_vp...
   obfs: salamander
   obfs-password: eqzkfwjlso4xl4dn
   password: 55sr4jfcmwvaddh4
@@ -1095,7 +1135,7 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
-- name: HY2-07 Telegram:@v2rayng3
+- name: HY2-09 Telegram:@v2rayng3
   obfs: salamander
   obfs-password: uw9b2qq5rx
   password: 6aab8efdf13945829ae3699c342be406
@@ -1105,7 +1145,7 @@ proxies:
   sni: fiproxy1.lockdwn.com
   tls: false
   type: hysteria2
-- name: HY2-08 @EXPRESSVPN_420
+- name: HY2-10 @EXPRESSVPN_420
   obfs: salamander
   obfs-password: ovhugc2itg9w5jyx
   password: 71rv8razg7dylovi
@@ -1115,7 +1155,7 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: HY2-09 🚹100@v2ray_configs_pools
+- name: HY2-11 🚹100@v2ray_configs_pools
   password: AJ02ZEa6nTedX4HpVsdk
   port: 8444
   server: 176.122.142.220
@@ -1123,7 +1163,7 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: HY2-10 🩵+@Azarakhsh_Proxy+🩷
+- name: HY2-12 🩵+@Azarakhsh_Proxy+🩷
   obfs: salamander
   obfs-password: KevinZakarian
   password: KevinZakarian
@@ -1133,17 +1173,7 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: HY2-11 @vmesskhodam
-  obfs: salamander
-  obfs-password: jf1hn2edhv06cp6p
-  password: StableInternet
-  port: 37842
-  server: us-super.accuratenetworkchecker.ir
-  skip-cert-verify: false
-  sni: us.accuratenetworkchecker.ir
-  tls: false
-  type: hysteria2
-- name: HY2-12 @prrofile_purple | ViP ⚡
+- name: HY2-13 @prrofile_purple | ViP ⚡
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: Telegram
@@ -1153,7 +1183,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: HY2-13 Telegram@vpnjey
+- name: HY2-14 Telegram@vpnjey
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJEy
@@ -1163,7 +1193,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 'HY2-14 Telegram@vpnjey #1'
+- name: 'HY2-15 Telegram@vpnjey #1'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: VPNJEy
@@ -1171,15 +1201,6 @@ proxies:
   server: 2a0f:5707:aaf1:11a6::1
   skip-cert-verify: true
   sni: de2.jey.cc.cd
-  tls: false
-  type: hysteria2
-- name: 'HY2-15 @VPsave #1'
-  obfs: salamander
-  obfs-password: da46afcd70aee39439c6bfdafa387235
-  password: aa1277571258a76e3274aa6bb30e38aa
-  port: 443
-  server: 48.102.166.185
-  skip-cert-verify: false
   tls: false
   type: hysteria2
 proxy-groups:
@@ -1196,7 +1217,7 @@ proxy-groups:
 - name: 自动选择
   type: url-test
   proxies:
-  - JP-01 日本 002
+  - JP-01 🇯🇵 日本 | JPN 2
   - JP-02 日本 003
   - JP-03 日本 009
   - JP-04 日本 010
@@ -1208,105 +1229,107 @@ proxy-groups:
   - JP-10 日本 021
   - JP-11 日本 028
   - JP-12 日本 029
-  - JP-13 日本 038
-  - JP-14 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 'JP-15 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  - 'JP-16 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 'JP-17 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - 'JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 'JP-19 🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - 'JP-20 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 'JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  - 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
-  - SG-01 🇸🇬[www.v2nodes.com] vless-SG
+  - JP-13 日本 035
+  - JP-14 日本 036
+  - JP-15 日本 037
+  - JP-16 日本 038
+  - JP-17 日本 039
+  - JP-18 日本 040
+  - JP-19 日本 044
+  - JP-20 日本 045
+  - JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  - 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
+  - SG-01 🇸🇬[www.v2nodes.com] vless-SG-3...
   - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG #1'
   - SG-03 🇸🇬[www.v2nodes.com] vless-SG-1...
-  - 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - 'SG-05 🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - SG-06 新加坡 001
-  - SG-07 新加坡 004
-  - SG-08 新加坡 014
-  - SG-09 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  - SG-10 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 'SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - SG-12 🇸🇬 新加坡|@ripaojiedian
-  - SG-13 新加坡3|@ripaojiedian
+  - 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - 'SG-05 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 'SG-06 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - 'SG-07 🇸🇬[www.v2nodes.com] trojan-SG-... #3'
+  - SG-08 新加坡 001
+  - SG-09 新加坡 004
+  - SG-10 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-12 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-13 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-14 新加坡 012
+  - SG-15 新加坡 018
   - US-01 🇺🇸US_18|1.1MB/s
   - US-02 🇺🇸US_19|2.5MB/s
   - US-03 🇺🇸US_21|1.5MB/s
   - US-04 🇺🇸US_24|2.8MB/s
   - US-05 🇺🇸US_25|4.0MB/s
-  - US-06 ProxyPool | 🇺🇸 美国 | USA 3
-  - US-07 美国 009
-  - US-08 美国 075
-  - US-09 美国 080
-  - US-10 美国 081
-  - US-11 美国 083
-  - US-12 美国 084
-  - US-13 美国 086
-  - US-14 美国 087
-  - US-15 美国 088
-  - US-16 美国 089
-  - US-17 美国 090
-  - US-18 美国 093
-  - US-19 美国 094
-  - US-20 美国 096
-  - SEA-01 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - SEA-02 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - SEA-04 🇻🇳 越南 | VNM
-  - SEA-05 马来西亚 001
-  - SEA-06 🇲🇾[www.v2nodes.com] ss-MY-1625...
-  - SEA-07 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - SEA-08 🇰🇭 柬埔寨 | KHM
+  - US-06 ProxyPool | 🇺🇸 美国 | USA 6
+  - US-07 ProxyPool | 🇺🇸 美国 | USA 12
+  - US-08 ProxyPool | 🇺🇸 美国 | USA 14
+  - US-09 美国 028
+  - US-10 美国 094
+  - US-11 美国 099
+  - US-12 美国 100
+  - US-13 美国 102
+  - US-14 美国 103
+  - US-15 美国 105
+  - US-16 美国 106
+  - US-17 美国 107
+  - US-18 美国 108
+  - US-19 美国 109
+  - US-20 美国 112
+  - SEA-01 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - SEA-02 🇰🇭 柬埔寨 | KHM
+  - SEA-03 🇹🇭 泰国 | THA
+  - SEA-04 马来西亚 001
+  - SEA-05 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - SEA-06 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  - SEA-07 马来西亚 002
+  - SEA-08 泰国 002
   - SEA-09 菲律宾 001
-  - SEA-10 泰国 001
-  - OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - OTH-02 🏳[www.v2nodes.com] vless-
-  - OTH-03 🇨🇦[www.v2nodes.com] vless-CA-1...
-  - OTH-04 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 'OTH-05 🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - 'OTH-06 🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 'OTH-07 🏳[www.v2nodes.com] vless- #1'
-  - OTH-08 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - OTH-09 🇱🇰[www.v2nodes.com] vless-LK-7...
-  - OTH-10 🇱🇰[www.v2nodes.com] vless-LK-6...
-  - 'OTH-11 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - OTH-12 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 'OTH-13 🏳[www.v2nodes.com] vless- #2'
-  - 'OTH-14 🏳[www.v2nodes.com] vless- #3'
-  - 'OTH-15 🏳[www.v2nodes.com] vless- #4'
-  - 'OTH-16 🇫🇷 法国 | FRA #1'
-  - 'OTH-17 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-  - OTH-18 台湾1|@ripaojiedian
-  - OTH-19 🇷🇺RU_1|1.0MB/s
-  - OTH-20 🇫🇮FI_1|2.2MB/s
-  - OTH-21 🇩🇪DE_4|3.7MB/s
-  - OTH-22 🇩🇪DE_7|1.1MB/s
+  - SEA-10 泰国 003
+  - OTH-01 🏳[www.v2nodes.com] vless-
+  - OTH-02 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 'OTH-03 🏳[www.v2nodes.com] vless- #1'
+  - OTH-04 🇨🇦[www.v2nodes.com] vless-CA-1...
+  - OTH-05 🇨🇿 捷克 | CZE
+  - OTH-06 🇫🇮[www.v2nodes.com] vless-FI-1...
+  - 'OTH-07 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - OTH-08 🇬🇧[www.v2nodes.com] vless-GB-1...
+  - 'OTH-09 🏳[www.v2nodes.com] vless- #2'
+  - 'OTH-10 🏳[www.v2nodes.com] vless- #3'
+  - OTH-11 🇱🇰[www.v2nodes.com] vless-LK-7...
+  - OTH-12 🇱🇰[www.v2nodes.com] vless-LK-6...
+  - 'OTH-13 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - 'OTH-14 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - OTH-15 🇵🇱[www.v2nodes.com] vless-PL-1...
+  - 'OTH-16 🏳[www.v2nodes.com] vless- #4'
+  - OTH-17 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - 'OTH-18 🏳[www.v2nodes.com] vless- #5'
+  - 'OTH-19 🏳[www.v2nodes.com] vless- #6'
+  - 'OTH-20 🏳[www.v2nodes.com] vless- #7'
+  - 'OTH-21 🇦🇪 阿联酋 | ARE #1'
+  - 'OTH-22 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - HY2-01 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - HY2-02 @VPsave
-  - HY2-03 @OutlineReleasedKey
-  - HY2-04 🇷🇺248987 | ⚡️Telegram = t.me/S...
-  - HY2-05 🚹97@v2ray_configs_pools
-  - HY2-06 @meliproxyy
-  - HY2-07 Telegram:@v2rayng3
-  - HY2-08 @EXPRESSVPN_420
-  - HY2-09 🚹100@v2ray_configs_pools
-  - HY2-10 🩵+@Azarakhsh_Proxy+🩷
-  - HY2-11 @vmesskhodam
-  - HY2-12 @prrofile_purple | ViP ⚡
-  - HY2-13 Telegram@vpnjey
-  - 'HY2-14 Telegram@vpnjey #1'
-  - 'HY2-15 @VPsave #1'
+  - HY2-02 @OutlineReleasedKey
+  - HY2-03 @meliproxyy
+  - HY2-04 🚹97@v2ray_configs_pools
+  - HY2-05 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  - HY2-06 🇳🇱249345 | ⚡️Telegram = t.me/S...
+  - HY2-07 🇱🇻249346 | ⚡️Telegram = t.me/S...
+  - HY2-08  ⚜️Join ->[Telegram:tik7net_vp...
+  - HY2-09 Telegram:@v2rayng3
+  - HY2-10 @EXPRESSVPN_420
+  - HY2-11 🚹100@v2ray_configs_pools
+  - HY2-12 🩵+@Azarakhsh_Proxy+🩷
+  - HY2-13 @prrofile_purple | ViP ⚡
+  - HY2-14 Telegram@vpnjey
+  - 'HY2-15 Telegram@vpnjey #1'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 日本
   type: url-test
   proxies:
-  - JP-01 日本 002
+  - JP-01 🇯🇵 日本 | JPN 2
   - JP-02 日本 003
   - JP-03 日本 009
   - JP-04 日本 010
@@ -1318,37 +1341,39 @@ proxy-groups:
   - JP-10 日本 021
   - JP-11 日本 028
   - JP-12 日本 029
-  - JP-13 日本 038
-  - JP-14 🇯🇵[www.v2nodes.com] ss-JP-1625...
-  - 'JP-15 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
-  - 'JP-16 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
-  - 'JP-17 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
-  - 'JP-18 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
-  - 'JP-19 🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
-  - 'JP-20 🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
-  - 'JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625... #7'
-  - 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
-  - 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
-  - 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
-  - 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #11'
+  - JP-13 日本 035
+  - JP-14 日本 036
+  - JP-15 日本 037
+  - JP-16 日本 038
+  - JP-17 日本 039
+  - JP-18 日本 040
+  - JP-19 日本 044
+  - JP-20 日本 045
+  - JP-21 🇯🇵[www.v2nodes.com] ss-JP-1625...
+  - 'JP-22 🇯🇵[www.v2nodes.com] ss-JP-1625... #1'
+  - 'JP-23 🇯🇵[www.v2nodes.com] ss-JP-1625... #2'
+  - 'JP-24 🇯🇵[www.v2nodes.com] ss-JP-1625... #3'
+  - 'JP-25 🇯🇵[www.v2nodes.com] ss-JP-1625... #4'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 新加坡
   type: url-test
   proxies:
-  - SG-01 🇸🇬[www.v2nodes.com] vless-SG
+  - SG-01 🇸🇬[www.v2nodes.com] vless-SG-3...
   - 'SG-02 🇸🇬[www.v2nodes.com] vless-SG #1'
   - SG-03 🇸🇬[www.v2nodes.com] vless-SG-1...
-  - 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - 'SG-05 🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - SG-06 新加坡 001
-  - SG-07 新加坡 004
-  - SG-08 新加坡 014
-  - SG-09 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  - SG-10 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 'SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - SG-12 🇸🇬 新加坡|@ripaojiedian
-  - SG-13 新加坡3|@ripaojiedian
+  - 'SG-04 🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - 'SG-05 🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 'SG-06 🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  - 'SG-07 🇸🇬[www.v2nodes.com] trojan-SG-... #3'
+  - SG-08 新加坡 001
+  - SG-09 新加坡 004
+  - SG-10 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - SG-11 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 'SG-12 🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 'SG-13 🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  - SG-14 新加坡 012
+  - SG-15 新加坡 018
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 美国
@@ -1359,83 +1384,83 @@ proxy-groups:
   - US-03 🇺🇸US_21|1.5MB/s
   - US-04 🇺🇸US_24|2.8MB/s
   - US-05 🇺🇸US_25|4.0MB/s
-  - US-06 ProxyPool | 🇺🇸 美国 | USA 3
-  - US-07 美国 009
-  - US-08 美国 075
-  - US-09 美国 080
-  - US-10 美国 081
-  - US-11 美国 083
-  - US-12 美国 084
-  - US-13 美国 086
-  - US-14 美国 087
-  - US-15 美国 088
-  - US-16 美国 089
-  - US-17 美国 090
-  - US-18 美国 093
-  - US-19 美国 094
-  - US-20 美国 096
+  - US-06 ProxyPool | 🇺🇸 美国 | USA 6
+  - US-07 ProxyPool | 🇺🇸 美国 | USA 12
+  - US-08 ProxyPool | 🇺🇸 美国 | USA 14
+  - US-09 美国 028
+  - US-10 美国 094
+  - US-11 美国 099
+  - US-12 美国 100
+  - US-13 美国 102
+  - US-14 美国 103
+  - US-15 美国 105
+  - US-16 美国 106
+  - US-17 美国 107
+  - US-18 美国 108
+  - US-19 美国 109
+  - US-20 美国 112
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 东南亚
   type: url-test
   proxies:
-  - SEA-01 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - SEA-02 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - SEA-03 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - SEA-04 🇻🇳 越南 | VNM
-  - SEA-05 马来西亚 001
-  - SEA-06 🇲🇾[www.v2nodes.com] ss-MY-1625...
-  - SEA-07 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - SEA-08 🇰🇭 柬埔寨 | KHM
+  - SEA-01 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - SEA-02 🇰🇭 柬埔寨 | KHM
+  - SEA-03 🇹🇭 泰国 | THA
+  - SEA-04 马来西亚 001
+  - SEA-05 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - SEA-06 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  - SEA-07 马来西亚 002
+  - SEA-08 泰国 002
   - SEA-09 菲律宾 001
-  - SEA-10 泰国 001
+  - SEA-10 泰国 003
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: 其他
   type: url-test
   proxies:
-  - OTH-01 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - OTH-02 🏳[www.v2nodes.com] vless-
-  - OTH-03 🇨🇦[www.v2nodes.com] vless-CA-1...
-  - OTH-04 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 'OTH-05 🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - 'OTH-06 🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 'OTH-07 🏳[www.v2nodes.com] vless- #1'
-  - OTH-08 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - OTH-09 🇱🇰[www.v2nodes.com] vless-LK-7...
-  - OTH-10 🇱🇰[www.v2nodes.com] vless-LK-6...
-  - 'OTH-11 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - OTH-12 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 'OTH-13 🏳[www.v2nodes.com] vless- #2'
-  - 'OTH-14 🏳[www.v2nodes.com] vless- #3'
-  - 'OTH-15 🏳[www.v2nodes.com] vless- #4'
-  - 'OTH-16 🇫🇷 法国 | FRA #1'
-  - 'OTH-17 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-  - OTH-18 台湾1|@ripaojiedian
-  - OTH-19 🇷🇺RU_1|1.0MB/s
-  - OTH-20 🇫🇮FI_1|2.2MB/s
-  - OTH-21 🇩🇪DE_4|3.7MB/s
-  - OTH-22 🇩🇪DE_7|1.1MB/s
+  - OTH-01 🏳[www.v2nodes.com] vless-
+  - OTH-02 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 'OTH-03 🏳[www.v2nodes.com] vless- #1'
+  - OTH-04 🇨🇦[www.v2nodes.com] vless-CA-1...
+  - OTH-05 🇨🇿 捷克 | CZE
+  - OTH-06 🇫🇮[www.v2nodes.com] vless-FI-1...
+  - 'OTH-07 🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - OTH-08 🇬🇧[www.v2nodes.com] vless-GB-1...
+  - 'OTH-09 🏳[www.v2nodes.com] vless- #2'
+  - 'OTH-10 🏳[www.v2nodes.com] vless- #3'
+  - OTH-11 🇱🇰[www.v2nodes.com] vless-LK-7...
+  - OTH-12 🇱🇰[www.v2nodes.com] vless-LK-6...
+  - 'OTH-13 🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - 'OTH-14 🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - OTH-15 🇵🇱[www.v2nodes.com] vless-PL-1...
+  - 'OTH-16 🏳[www.v2nodes.com] vless- #4'
+  - OTH-17 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - 'OTH-18 🏳[www.v2nodes.com] vless- #5'
+  - 'OTH-19 🏳[www.v2nodes.com] vless- #6'
+  - 'OTH-20 🏳[www.v2nodes.com] vless- #7'
+  - 'OTH-21 🇦🇪 阿联酋 | ARE #1'
+  - 'OTH-22 🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   url: http://www.gstatic.com/generate_204
   interval: 300
 - name: Hy2实验
   type: url-test
   proxies:
   - HY2-01 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - HY2-02 @VPsave
-  - HY2-03 @OutlineReleasedKey
-  - HY2-04 🇷🇺248987 | ⚡️Telegram = t.me/S...
-  - HY2-05 🚹97@v2ray_configs_pools
-  - HY2-06 @meliproxyy
-  - HY2-07 Telegram:@v2rayng3
-  - HY2-08 @EXPRESSVPN_420
-  - HY2-09 🚹100@v2ray_configs_pools
-  - HY2-10 🩵+@Azarakhsh_Proxy+🩷
-  - HY2-11 @vmesskhodam
-  - HY2-12 @prrofile_purple | ViP ⚡
-  - HY2-13 Telegram@vpnjey
-  - 'HY2-14 Telegram@vpnjey #1'
-  - 'HY2-15 @VPsave #1'
+  - HY2-02 @OutlineReleasedKey
+  - HY2-03 @meliproxyy
+  - HY2-04 🚹97@v2ray_configs_pools
+  - HY2-05 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  - HY2-06 🇳🇱249345 | ⚡️Telegram = t.me/S...
+  - HY2-07 🇱🇻249346 | ⚡️Telegram = t.me/S...
+  - HY2-08  ⚜️Join ->[Telegram:tik7net_vp...
+  - HY2-09 Telegram:@v2rayng3
+  - HY2-10 @EXPRESSVPN_420
+  - HY2-11 🚹100@v2ray_configs_pools
+  - HY2-12 🩵+@Azarakhsh_Proxy+🩷
+  - HY2-13 @prrofile_purple | ViP ⚡
+  - HY2-14 Telegram@vpnjey
+  - 'HY2-15 Telegram@vpnjey #1'
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
